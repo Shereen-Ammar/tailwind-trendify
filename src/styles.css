@@ -1,1 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@import "flowbite/src/themes/default";
+
+
+@utility container{
+  margin-inline:auto;
+}
+
+@theme{
+  --color-mainColor:rgb(139, 94, 53);
+  --color-baseColor:rgb(9, 15, 65);
+}
+body{
+  font-family: "Playwrite HU", cursive;
+}
